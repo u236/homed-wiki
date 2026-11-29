@@ -53,28 +53,65 @@ title: 'Окружение для компиляции'
   -opensource \
   -confirm-license \
   -release \
-  -optimize-size \
   -shared \
+  -optimize-size \
   -prefix /my/qt/location \
   -xplatform my-qt-target \
   -c++std c++17 \
-  -no-gui \
-  -no-widgets \
-  -no-opengl \
-  -no-sql-sqlite2 \
-  -no-sql-psql \
-  -no-sql-mysql \
-  -no-sql-odbc \
-  -no-sql-oci \
-  -no-sql-ibase \
-  -no-sql-db2 \
+  -nomake examples \
+  -nomake tests \
   -no-freetype \
+  -no-glib \
+  -no-gui \
   -no-harfbuzz \
+  -no-iconv \
+  -no-icu \
   -no-libjpeg \
   -no-libpng \
+  -no-opengl \
+  -no-openssl \
+  -no-widgets \
   -no-zlib \
-  -nomake examples \
-  -nomake tests
+  -no-sql-db2 \
+  -no-sql-ibase \
+  -no-sql-mysql \
+  -no-sql-oci \
+  -no-sql-odbc \
+  -no-sql-psql \
+  -no-sql-sqlite2 \
+  -no-feature-animation \
+  -no-feature-bearermanagement \
+  -no-feature-big_codecs \
+  -no-feature-codecs \
+  -no-feature-commandlineparser \
+  -no-feature-concurrent \
+  -no-feature-dnslookup \
+  -no-feature-easingcurve \
+  -no-feature-ftp \
+  -no-feature-future \
+  -no-feature-gestures \
+  -no-feature-gssapi \
+  -no-feature-hijricalendar \
+  -no-feature-http \
+  -no-feature-islamiccivilcalendar \
+  -no-feature-itemmodel \
+  -no-feature-jalalicalendar \
+  -no-feature-localserver \
+  -no-feature-mimetype \
+  -no-feature-networkdiskcache \
+  -no-feature-networkproxy \
+  -no-feature-regularexpression \
+  -no-feature-sha3-fast \
+  -no-feature-sharedmemory \
+  -no-feature-statemachine \
+  -no-feature-system-proxies \
+  -no-feature-systemsemaphore \
+  -no-feature-testlib \
+  -no-feature-timezone \
+  -no-feature-topleveldomain \
+  -no-feature-translation \
+  -no-feature-xml \
+  -no-feature-xmlstreamwriter
 ```
 
 Важные параметры:
