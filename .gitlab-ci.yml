@@ -1,11 +1,13 @@
-variables:
-  DIR: /var/www/wiki.homed.dev
-
 Deploy:
   stage: deploy
   script:
-  - python scripts/zigbee.py >> docs/zigbee/devices.md || true
-  - rm -rf ${DIR}/*
-  - docker run --rm -u ${UID}:${UID} -v ${PWD}:/docs -v ${DIR}:/docs/site squidfunk/mkdocs-material build
+  - python3 scripts/zigbee.py >> docs/zigbee/devices.md || true
+  - docker run --rm -u ${UID}:${UID} -v ${PWD}:/docs squidfunk/mkdocs-material build
+  - mkdir -p ~/.ssh
+  - echo -e "Host *\n\tStrictHostKeyChecking no\n" > ~/.ssh/config
+  - eval $(ssh-agent -s)
+  - trap "ssh-agent -k" EXIT
+  - ssh-add <(echo "$SSH_KEY")
+  - rsync -rlt --delete site/ $SSH_USER@$SSH_HOST:/opt/www/wiki.homed.dev/
   only:
   - master
