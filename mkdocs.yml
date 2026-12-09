@@ -111,6 +111,7 @@ nav:
     - База данных:
       - custom/database/index.md
       - Биндинги: custom/database/bindings.md
+    - MQTT-устройства: custom/mqtt.md
 
   - Automation:
     - automation/index.md
