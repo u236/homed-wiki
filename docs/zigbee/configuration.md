@@ -29,8 +29,8 @@ status=homeassistant/status
 update=false
 
 [default]
-discovery=true
-cloud=true
+discovery=false
+cloud=false
 
 [device]
 database=/opt/homed-zigbee/database.json
@@ -256,8 +256,8 @@ port=tcp://192.168.1.23:4832
     update=false
 
     [default]
-    discovery=true
-    cloud=true
+    discovery=false
+    cloud=false
 
     [device]
     database=/opt/homed-zigbee/database.json
@@ -310,8 +310,8 @@ port=tcp://192.168.1.23:4832
     update=false
 
     [default]
-    discovery=true
-    cloud=true
+    discovery=false
+    cloud=false
 
     [device]
     database=/opt/homed-zigbee/database.json
@@ -361,8 +361,8 @@ port=tcp://192.168.1.23:4832
     update=false
 
     [default]
-    discovery=true
-    cloud=true
+    discovery=false
+    cloud=false
 
     [device]
     database=/opt/homed-zigbee/database.json
@@ -414,8 +414,8 @@ port=tcp://192.168.1.23:4832
     update=false
 
     [default]
-    discovery=true
-    cloud=true
+    discovery=false
+    cloud=false
 
     [device]
     database=/opt/homed-zigbee/database.json
@@ -467,8 +467,8 @@ port=tcp://192.168.1.23:4832
     update=false
 
     [default]
-    discovery=true
-    cloud=true
+    discovery=false
+    cloud=false
 
     [device]
     database=/opt/homed-zigbee/database.json

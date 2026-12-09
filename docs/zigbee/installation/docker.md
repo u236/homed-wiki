@@ -35,8 +35,8 @@ status=homeassistant/status
 update=false
 
 [default]
-discovery=true
-cloud=true
+discovery=false
+cloud=false
 
 [device]
 database=/data/database.json
