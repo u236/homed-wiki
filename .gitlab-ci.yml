@@ -8,6 +8,6 @@ Deploy:
   - eval $(ssh-agent -s)
   - trap "ssh-agent -k" EXIT
   - ssh-add <(echo "$SSH_KEY")
-  - rsync -rlt --delete site/ $SSH_USER@$SSH_HOST:/opt/www/wiki.homed.dev/
+  - rsync -rlt --delete site/ $SSH_USER@$SSH_HOST:/data/www/wiki.homed.dev/
   only:
   - master
